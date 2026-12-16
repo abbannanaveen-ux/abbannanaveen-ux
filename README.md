@@ -32,5 +32,5 @@ I build SystemVerilog & UVM testbenches, self-checking scoreboards, and regressi
 
 ## 📫 Connect
 
-* **LinkedIn:** [Add your LinkedIn URL here]
+* **LinkedIn:** [https://www.linkedin.com/in/naveenabbanna]
 * **Email:** abbannanaveen@gmail.com
