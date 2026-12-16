@@ -1,6 +1,6 @@
 # Hi, I'm Naveen Abbanna 👋
 
-**ECE '26 Graduate | Aspiring ASIC / SoC Verification Engineer** based in Bengaluru, India.  
+**ECE '26 Graduate | Aspiring ASIC / Design / SoC Verification Engineer ** based in Bengaluru, India.  
 I build SystemVerilog & UVM testbenches, self-checking scoreboards, and regression flows to catch protocol and corner-case bugs before tape-out.
 
 ---
