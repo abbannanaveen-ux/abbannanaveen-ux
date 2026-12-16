@@ -16,7 +16,7 @@ I build SystemVerilog & UVM testbenches, self-checking scoreboards, and regressi
 
 ## 🚀 Featured Verification Projects
 
-* **[APB-Based SPI Protocol Verification (UVM)](https://github.com/abbannanaveen-ux/APB-SPI-Protocol-Verification-UVM)** — Verifies an APB-to-SPI bridge across SPI clock modes (`CPOL`/`CPHA`), with dedicated APB/SPI agents, a self-checking scoreboard, FSDB waveform dumping, and `Makefile`-driven regressions.
+* **[APB-Based SPI Protocol Verification (UVM)](https://github.com/abbannanaveen-ux/APB_SPI_Protocol_Verification_UVM)** — Verifies an APB-to-SPI bridge across SPI clock modes (`CPOL`/`CPHA`), with dedicated APB/SPI agents, a self-checking scoreboard, FSDB waveform dumping, and `Makefile`-driven regressions.
 * **UVM Verification Environment for 4-Chip RAM SoC** — Multi-agent UVM environment (4 write agents, 4 read agents, virtual sequencer, config objects, constrained-random + directed virtual sequences, scoreboard, covergroups, and merged coverage in VCS/Questa).
 * **Dual-Port RAM Verification Environment** — Class-based SystemVerilog testbench with mailboxes/virtual interfaces, constrained-random stimulus, reference model, scoreboard, and functional coverage.
 
